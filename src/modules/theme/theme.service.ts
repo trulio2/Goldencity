@@ -1,5 +1,9 @@
-import { type IThemeService, type Theme, THEMES } from '@/types'
-import { themeStore } from './theme.store'
+import {
+  type IThemeService,
+  type Theme,
+  THEMES
+} from '../../types/theme.type.ts'
+import { themeStore } from './theme.store.ts'
 
 class ThemeService implements IThemeService {
   constructor() {}

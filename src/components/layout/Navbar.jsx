@@ -1,9 +1,15 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { FiMenu, FiX } from 'react-icons/fi'
+import IoC from '../../ioc/index.ts'
+import { SERVICES } from '../../types/services.types.ts'
+
+const themeService = IoC.getOrCreateInstance(SERVICES.THEME)
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
+
+  const theme = themeService.getTheme()
 
   const navigation = [
     { name: 'Home', href: '/' },
