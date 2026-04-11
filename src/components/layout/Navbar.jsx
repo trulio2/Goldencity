@@ -61,10 +61,9 @@ function Navbar() {
             <button
               type="button"
               onClick={() => themeService.setTheme()}
-              className="inline-flex items-center gap-2 rounded-full border border-secondary-200 dark:border-secondary-600 bg-white dark:bg-secondary-700 text-secondary-700 dark:text-secondary-200 hover:border-primary-200 dark:hover:border-primary-500 hover:text-primary-600 dark:hover:text-primary-400 px-3 py-2 text-sm font-medium transition-colors"
+              className="inline-flex items-center justify-center rounded-full border border-secondary-200 dark:border-secondary-600 bg-white dark:bg-secondary-700 text-secondary-700 dark:text-secondary-200 hover:border-primary-200 dark:hover:border-primary-500 hover:text-primary-600 dark:hover:text-primary-400 p-2"
             >
-              {isDarkMode ? <FiSun size={16} /> : <FiMoon size={16} />}
-              {isDarkMode ? 'Light mode' : 'Dark mode'}
+              {isDarkMode ? <FiSun size={18} /> : <FiMoon size={18} />}
             </button>
             <button className="btn dark:border-primary-500 dark:hover:bg-primary-700">
               Connect
