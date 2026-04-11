@@ -302,9 +302,9 @@ function Properties() {
             <motion.div
               key={property.id}
               className="bg-white dark:bg-secondary-800 rounded-lg shadow-md dark:shadow-primary-900/20 overflow-hidden"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: index * 0.1 }}
+              transition={{ delay: index * 0.05, duration: 0.3, ease: "easeOut" }}
             >
               <Link to={`/properties/${property.id}`}>
                 <div className="relative h-48">

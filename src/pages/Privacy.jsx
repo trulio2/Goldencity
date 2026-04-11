@@ -117,8 +117,9 @@ We aim to respond to all inquiries within 48 hours.`
     <div className="min-h-screen bg-secondary-50 dark:bg-secondary-900 py-16">
       <div className="container">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.3, ease: "easeOut" }}
           className="max-w-4xl mx-auto"
         >
           <h1 className="text-4xl font-bold text-center mb-4 text-secondary-900 dark:text-white">
@@ -133,10 +134,10 @@ We aim to respond to all inquiries within 48 hours.`
               {sections.map((section, index) => (
                 <motion.div
                   key={index}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
-                  transition={{ delay: index * 0.1 }}
+                  transition={{ delay: index * 0.05, duration: 0.3, ease: "easeOut" }}
                 >
                   <h2 className="text-2xl font-semibold mb-4 text-secondary-900 dark:text-white">
                     {section.title}

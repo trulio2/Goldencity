@@ -66,11 +66,12 @@ function BlogPost() {
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/50 dark:bg-black/70" />
-        <div className="absolute inset-0 flex items-center">
+          <div className="absolute inset-0 flex items-center">
           <div className="container">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.3, ease: "easeOut" }}
               className="max-w-3xl text-white"
             >
               <Link
@@ -105,9 +106,9 @@ function BlogPost() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {/* Main Content */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.2 }}
+            transition={{ delay: 0.1, duration: 0.3, ease: "easeOut" }}
             className="lg:col-span-2"
           >
             <div className="bg-white dark:bg-secondary-800 rounded-lg shadow-md dark:shadow-primary-900/20 p-8">
@@ -120,9 +121,9 @@ function BlogPost() {
 
           {/* Sidebar */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 0, x: 10 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ delay: 0.4 }}
+            transition={{ delay: 0.15, duration: 0.3, ease: "easeOut" }}
           >
             <div className="space-y-6">
               {/* Share */}

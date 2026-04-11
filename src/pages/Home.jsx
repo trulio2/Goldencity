@@ -266,17 +266,17 @@ function Home() {
         <div className="relative container text-center text-white space-y-8">
           <motion.h1
             className="text-5xl font-bold"
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.4, ease: "easeOut" }}
           >
             Invest and Trade in Real Estate with Cryptocurrency
           </motion.h1>
           <motion.p
             className="text-xl max-w-2xl mx-auto"
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
+            transition={{ duration: 0.4, delay: 0.1, ease: "easeOut" }}
           >
             Own fractional shares of premium properties through NFTs. Start
             investing with as little as $10.
@@ -299,10 +299,10 @@ function Home() {
             <motion.div
               key={index}
               className="relative"
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.2 }}
+              transition={{ delay: index * 0.1, duration: 0.3, ease: "easeOut" }}
             >
               <div className="bg-white dark:bg-secondary-800 p-6 rounded-lg shadow-md dark:shadow-primary-900/20 text-center">
                 <div className="bg-primary-50 dark:bg-primary-900/30 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -516,8 +516,9 @@ function Home() {
       {/* Blog */}
       <div className="container bg-secondary-50 dark:bg-secondary-900 py-24">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.3, ease: "easeOut" }}
           className="text-center max-w-3xl mx-auto mb-12"
         >
           <h1 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">
@@ -533,10 +534,10 @@ function Home() {
           {blogPosts.map((post, index) => (
             <motion.article
               key={post.id}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
+              transition={{ delay: index * 0.05, duration: 0.3, ease: "easeOut" }}
               className="bg-white dark:bg-secondary-800 rounded-lg shadow-md dark:shadow-primary-900/20 overflow-hidden"
             >
               <Link to={`/blog/${post.slug}`}>
@@ -616,7 +617,7 @@ function Home() {
                             initial={{ height: 0, opacity: 0 }}
                             animate={{ height: 'auto', opacity: 1 }}
                             exit={{ height: 0, opacity: 0 }}
-                            transition={{ duration: 0.3 }}
+                            transition={{ duration: 0.2 }}
                             className="overflow-hidden"
                           >
                             <p className="mt-4 text-secondary-600 dark:text-secondary-300">

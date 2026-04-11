@@ -89,9 +89,9 @@ function About() {
       <section className="relative bg-secondary-900 dark:bg-secondary-800 text-white py-24">
         <div className="container">
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.3, ease: "easeOut" }}
             className="max-w-3xl mx-auto text-center"
           >
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
@@ -110,15 +110,15 @@ function About() {
       <section className="py-16">
         <div className="container">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {stats.map((stat, index) => (
-              <motion.div
-                key={index}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
-                className="bg-white dark:bg-secondary-800 rounded-lg p-6 text-center shadow-md dark:shadow-primary-900/20"
-              >
+              {stats.map((stat, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, y: 10 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.05, duration: 0.3, ease: "easeOut" }}
+                  className="bg-white dark:bg-secondary-800 rounded-lg p-6 text-center shadow-md dark:shadow-primary-900/20"
+                >
                 <stat.icon className="w-8 h-8 mx-auto mb-4 text-primary-600 dark:text-primary-400" />
                 <div className="text-3xl font-bold text-secondary-900 dark:text-white mb-2">
                   {stat.value}
@@ -145,9 +145,10 @@ function About() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
+              transition={{ duration: 0.3, ease: "easeOut" }}
               className="text-center"
             >
               <div className="bg-primary-50 dark:bg-primary-900/30 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
@@ -161,10 +162,10 @@ function About() {
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
+              transition={{ delay: 0.1, duration: 0.3, ease: "easeOut" }}
               className="text-center"
             >
               <div className="bg-primary-50 dark:bg-primary-900/30 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
@@ -178,10 +179,10 @@ function About() {
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: 0.4 }}
+              transition={{ delay: 0.15, duration: 0.3, ease: "easeOut" }}
               className="text-center"
             >
               <div className="bg-primary-50 dark:bg-primary-900/30 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
@@ -207,10 +208,10 @@ function About() {
             {team.map((member, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                transition={{ delay: index * 0.05, duration: 0.3, ease: "easeOut" }}
                 className="bg-white dark:bg-secondary-800 rounded-lg shadow-md dark:shadow-primary-900/20 overflow-hidden"
               >
                 <img
@@ -241,10 +242,10 @@ function About() {
             {partners.map((partner, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: index * 0.1 }}
+                transition={{ delay: index * 0.05, duration: 0.3, ease: "easeOut" }}
                 className="text-center"
               >
                 <partner.icon

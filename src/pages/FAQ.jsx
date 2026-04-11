@@ -219,8 +219,9 @@ function FAQ() {
     <div className="min-h-screen bg-secondary-50 dark:bg-secondary-900 py-16">
       <div className="container">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.3, ease: "easeOut" }}
           className="max-w-3xl mx-auto"
         >
           <h1 className="text-4xl font-bold text-center mb-4 text-secondary-900 dark:text-white">
@@ -262,7 +263,7 @@ function FAQ() {
                             initial={{ height: 0, opacity: 0 }}
                             animate={{ height: 'auto', opacity: 1 }}
                             exit={{ height: 0, opacity: 0 }}
-                            transition={{ duration: 0.3 }}
+                            transition={{ duration: 0.2 }}
                             className="overflow-hidden"
                           >
                             <p className="mt-4 text-secondary-600 dark:text-secondary-300">

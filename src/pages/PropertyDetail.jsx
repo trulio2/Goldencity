@@ -124,8 +124,9 @@ function PropertyDetail() {
           <div className="lg:col-span-2 space-y-8">
             {/* Image Gallery */}
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.3, ease: "easeOut" }}
               className="space-y-4"
             >
               <div className="h-96 rounded-lg overflow-hidden">
@@ -150,9 +151,9 @@ function PropertyDetail() {
 
             {/* Property Details */}
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
+              transition={{ delay: 0.1, duration: 0.3, ease: "easeOut" }}
               className="bg-white dark:bg-secondary-800 rounded-lg shadow-md dark:shadow-primary-900/20 p-6"
             >
               <h2 className="text-2xl font-bold mb-4 text-secondary-900 dark:text-white">Property Details</h2>
@@ -268,9 +269,9 @@ function PropertyDetail() {
 
           {/* Right Column */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 0, x: 10 }}
             animate={{ opacity: 1, x: 0 }}
-            transition={{ delay: 0.2 }}
+            transition={{ delay: 0.1, duration: 0.3, ease: "easeOut" }}
             className="space-y-6"
           >
             {/* Investment Card */}

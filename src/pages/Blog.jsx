@@ -112,8 +112,9 @@ function Blog() {
       <div className="container">
         {/* Header */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.3, ease: "easeOut" }}
           className="text-center max-w-3xl mx-auto mb-12"
         >
           <h1 className="text-4xl font-bold mb-4 text-secondary-900 dark:text-white">
@@ -163,10 +164,10 @@ function Blog() {
           {filteredPosts.map((post, index) => (
             <motion.article
               key={post.id}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ delay: index * 0.1 }}
+              transition={{ delay: index * 0.05, duration: 0.3, ease: "easeOut" }}
               className="bg-white dark:bg-secondary-800 rounded-lg shadow-md dark:shadow-primary-900/20 overflow-hidden"
             >
               <Link to={`/blog/${post.slug}`}>
