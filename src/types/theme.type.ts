@@ -1,6 +1,6 @@
-export type Theme = 'light' | 'dark' | 'dark-purple'
+export type Theme = 'light' | 'dark'
 
-export const THEMES: Theme[] = ['dark', 'dark-purple', 'light']
+export const THEMES: Theme[] = ['dark', 'light']
 
 export interface IThemeService {
   getTheme(): Theme
