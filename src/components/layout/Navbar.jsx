@@ -21,7 +21,7 @@ function Navbar() {
   ]
 
   return (
-    <nav className="bg-white shadow-sm">
+    <nav className="bg-white dark:bg-secondary-800 shadow-sm dark:shadow-md">
       <div className="container">
         <div className="flex justify-between h-16">
           <div className="flex">
@@ -41,7 +41,7 @@ function Navbar() {
                   strokeWidth="3"
                 />
               </svg>
-              <span className="text-2xl font-bold text-primary-600 mt-1.5">
+              <span className="text-2xl font-bold text-primary-600 dark:text-primary-400 mt-1.5">
                 GoldenCity
               </span>
             </Link>
@@ -53,7 +53,7 @@ function Navbar() {
               <Link
                 key={item.name}
                 to={item.href}
-                className="text-secondary-600 hover:text-primary-600 px-3 py-2 text-sm font-medium"
+                className="text-secondary-600 dark:text-secondary-300 hover:text-primary-600 dark:hover:text-primary-400 px-3 py-2 text-sm font-medium"
               >
                 {item.name}
               </Link>
@@ -61,11 +61,7 @@ function Navbar() {
             <button
               type="button"
               onClick={() => themeService.setTheme()}
-              className={`inline-flex items-center gap-2 rounded-full border px-3 py-2 text-sm font-medium transition-colors ${
-                isDarkMode
-                  ? 'border-secondary-700 bg-secondary-900 text-secondary-100 hover:border-primary-500 hover:text-primary-300'
-                  : 'border-secondary-200 bg-white text-secondary-700 hover:border-primary-200 hover:text-primary-600'
-              }`}
+              className="inline-flex items-center gap-2 rounded-full border border-secondary-200 dark:border-secondary-600 bg-white dark:bg-secondary-700 text-secondary-700 dark:text-secondary-200 hover:border-primary-200 dark:hover:border-primary-500 hover:text-primary-600 dark:hover:text-primary-400 px-3 py-2 text-sm font-medium transition-colors"
             >
               {isDarkMode ? <FiSun size={16} /> : <FiMoon size={16} />}
               {isDarkMode ? 'Light mode' : 'Dark mode'}
@@ -80,17 +76,13 @@ function Navbar() {
             <button
               type="button"
               onClick={() => themeService.setTheme()}
-              className={`inline-flex items-center justify-center rounded-full border p-2 transition-colors ${
-                isDarkMode
-                  ? 'border-secondary-700 bg-secondary-900 text-secondary-100'
-                  : 'border-secondary-200 bg-white text-secondary-700'
-              }`}
+              className="inline-flex items-center justify-center rounded-full border border-secondary-200 dark:border-secondary-600 bg-white dark:bg-secondary-700 text-secondary-700 dark:text-secondary-200 p-2 transition-colors"
             >
               {isDarkMode ? <FiSun size={18} /> : <FiMoon size={18} />}
             </button>
             <button
               type="button"
-              className="text-secondary-600 hover:text-primary-600"
+              className="text-secondary-600 dark:text-secondary-300 hover:text-primary-600 dark:hover:text-primary-400"
               onClick={() => setIsOpen(!isOpen)}
             >
               {isOpen ? <FiX size={24} /> : <FiMenu size={24} />}
@@ -106,14 +98,14 @@ function Navbar() {
                 <Link
                   key={item.name}
                   to={item.href}
-                  className="block px-3 py-2 text-base font-medium text-secondary-600 hover:text-primary-600 hover:bg-primary-50"
+                  className="block px-3 py-2 text-base font-medium text-secondary-600 dark:text-secondary-300 hover:text-primary-600 dark:hover:text-primary-400 hover:bg-primary-50 dark:hover:bg-secondary-700"
                   onClick={() => setIsOpen(false)}
                 >
                   {item.name}
                 </Link>
               ))}
               <button
-                className="block px-3 py-2 text-base font-medium text-white bg-primary-600 hover:bg-primary-700"
+                className="block px-3 py-2 text-base font-medium text-white bg-primary-600 hover:bg-primary-700 dark:bg-primary-600 dark:hover:bg-primary-700"
                 onClick={() => setIsOpen(false)}
               >
                 Connect
