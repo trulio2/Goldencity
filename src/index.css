@@ -12,6 +12,13 @@
   body {
     @apply font-sans text-secondary-800 bg-secondary-50 dark:text-secondary-100 dark:bg-secondary-900 transition-colors duration-300;
   }
+
+  body * {
+    transition:
+      background-color 0.3s ease,
+      color 0.3s ease,
+      border-color 0.3s ease;
+  }
 }
 
 @layer components {
