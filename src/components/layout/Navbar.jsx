@@ -21,7 +21,7 @@ function Navbar() {
   ]
 
   return (
-    <nav className="bg-white dark:bg-secondary-800 shadow-sm dark:shadow-md">
+    <nav className="sticky top-0 z-50 bg-white dark:bg-secondary-800 shadow-sm dark:shadow-md">
       <div className="container">
         <div className="flex justify-between h-16">
           <div className="flex">
