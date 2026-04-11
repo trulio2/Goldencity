@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
-import type { themeState } from '@/types'
+import type { themeState } from '../../types/theme.type'
 
 export const themeStore = create<themeState>()(
   persist(

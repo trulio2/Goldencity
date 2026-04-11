@@ -12,8 +12,10 @@ class ThemeService implements IThemeService {
     return themeStore((state) => state.theme)
   }
 
-  public setTheme(newTheme: Theme): void {
-    const { setTheme } = themeStore.getState()
+  public setTheme(): void {
+    const { setTheme, theme } = themeStore.getState()
+
+    const newTheme = theme === 'dark' ? 'light' : 'dark'
 
     document.documentElement.classList.remove(...THEMES)
     document.documentElement.classList.add(newTheme)
