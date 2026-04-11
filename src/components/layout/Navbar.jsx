@@ -1,16 +1,10 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { FiMenu, FiMoon, FiSun, FiX } from 'react-icons/fi'
-import IoC from '../../ioc/index.ts'
-import { themeStore } from '../../modules/theme/theme.store.ts'
-import { SERVICES } from '../../types/services.types.ts'
-
-const themeService = IoC.getOrCreateInstance(SERVICES.THEME)
+import { FiMenu, FiX } from 'react-icons/fi'
+import ThemeToggle from './ThemeToggle.jsx'
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
-  const theme = themeStore((state) => state.theme)
-  const isDarkMode = theme !== 'light'
 
   const navigation = [
     { name: 'Home', href: '/' },
@@ -58,13 +52,7 @@ function Navbar() {
                 {item.name}
               </Link>
             ))}
-            <button
-              type="button"
-              onClick={() => themeService.setTheme()}
-              className="inline-flex items-center justify-center rounded-full border border-secondary-200 dark:border-secondary-600 bg-white dark:bg-secondary-700 text-secondary-700 dark:text-secondary-200 hover:border-primary-200 dark:hover:border-primary-500 hover:text-primary-600 dark:hover:text-primary-400 p-2"
-            >
-              {isDarkMode ? <FiSun size={18} /> : <FiMoon size={18} />}
-            </button>
+            <ThemeToggle />
             <button className="btn dark:border-primary-500 dark:hover:bg-primary-700">
               Connect
             </button>
@@ -72,13 +60,7 @@ function Navbar() {
 
           {/* Mobile menu button */}
           <div className="flex items-center gap-2 md:hidden">
-            <button
-              type="button"
-              onClick={() => themeService.setTheme()}
-              className="inline-flex items-center justify-center rounded-full border border-secondary-200 dark:border-secondary-600 bg-white dark:bg-secondary-700 text-secondary-700 dark:text-secondary-200 p-2 transition-colors"
-            >
-              {isDarkMode ? <FiSun size={18} /> : <FiMoon size={18} />}
-            </button>
+            <ThemeToggle />
             <button
               type="button"
               className="text-secondary-600 dark:text-secondary-300 hover:text-primary-600 dark:hover:text-primary-400"
