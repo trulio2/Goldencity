@@ -3,7 +3,6 @@ import { SERVICES } from '../types/services.types.ts'
 
 class IoC {
   private instances: { [key: string]: any } = {}
-  private sockets: { [key: string]: WebSocket } = {}
 
   public getOrCreateInstance<T>(name: string): T {
     const instance = this.instances[name]
@@ -24,15 +23,6 @@ class IoC {
     console.log('New instance created', name)
 
     return newInstance
-  }
-
-  public getOrCreateSocket(url: string): WebSocket {
-    if (!this.sockets[url]) {
-      this.sockets[url] = new WebSocket(url)
-      console.log('New socket created', url)
-    }
-
-    return this.sockets[url]
   }
 
   public cleanUp(name: string): void {
