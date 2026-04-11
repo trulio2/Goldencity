@@ -50,7 +50,7 @@
     "zustand": "^5.0.12"
   },
   "scripts": {
-    "start": "concurrently \"node contracts/server.js\" \"react-app-rewired start\"",
+    "start": "concurrently \"react-app-rewired start\"",
     "build": "concurrently \"node contracts/server.js\" \"react-app-rewired start\"",
     "test": "concurrently \"node contracts/server.js\" \"react-app-rewired start\"",
     "eject": "concurrently \"node contracts/server.js\" \"react-app-rewired start\""
