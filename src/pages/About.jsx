@@ -84,9 +84,9 @@ function About() {
   ]
 
   return (
-    <div className="min-h-screen bg-secondary-50">
+    <div className="min-h-screen bg-secondary-50 dark:bg-secondary-900">
       {/* Hero Section */}
-      <section className="relative bg-secondary-900 text-white py-24">
+      <section className="relative bg-secondary-900 dark:bg-secondary-800 text-white py-24">
         <div className="container">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -117,13 +117,13 @@ function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="bg-white rounded-lg p-6 text-center shadow-md"
+                className="bg-white dark:bg-secondary-800 rounded-lg p-6 text-center shadow-md dark:shadow-primary-900/20"
               >
-                <stat.icon className="w-8 h-8 mx-auto mb-4 text-primary-600" />
-                <div className="text-3xl font-bold text-secondary-900 mb-2">
+                <stat.icon className="w-8 h-8 mx-auto mb-4 text-primary-600 dark:text-primary-400" />
+                <div className="text-3xl font-bold text-secondary-900 dark:text-white mb-2">
                   {stat.value}
                 </div>
-                <div className="text-secondary-600">{stat.label}</div>
+                <div className="text-secondary-600 dark:text-secondary-300">{stat.label}</div>
               </motion.div>
             ))}
           </div>
@@ -131,11 +131,11 @@ function About() {
       </section>
 
       {/* Mission Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-white dark:bg-secondary-800">
         <div className="container">
           <div className="max-w-3xl mx-auto text-center mb-16">
-            <h2 className="text-3xl font-bold mb-6">Our Mission</h2>
-            <p className="text-lg text-secondary-600">
+            <h2 className="text-3xl font-bold mb-6 text-secondary-900 dark:text-white">Our Mission</h2>
+            <p className="text-lg text-secondary-600 dark:text-secondary-300">
               To democratize real estate investment by leveraging blockchain
               technology, making property ownership accessible to investors
               worldwide through fractional ownership and cryptocurrency
@@ -150,11 +150,11 @@ function About() {
               viewport={{ once: true }}
               className="text-center"
             >
-              <div className="bg-primary-50 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
-                <FaHandshake className="w-8 h-8 text-primary-600" />
+              <div className="bg-primary-50 dark:bg-primary-900/30 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                <FaHandshake className="w-8 h-8 text-primary-600 dark:text-primary-400" />
               </div>
-              <h3 className="text-xl font-semibold mb-4">Accessibility</h3>
-              <p className="text-secondary-600">
+              <h3 className="text-xl font-semibold mb-4 text-secondary-900 dark:text-white">Accessibility</h3>
+              <p className="text-secondary-600 dark:text-secondary-300">
                 Making real estate investment available to everyone through
                 fractional ownership and cryptocurrency payments.
               </p>
@@ -167,11 +167,11 @@ function About() {
               transition={{ delay: 0.2 }}
               className="text-center"
             >
-              <div className="bg-primary-50 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
-                <FiShield className="w-8 h-8 text-primary-600" />
+              <div className="bg-primary-50 dark:bg-primary-900/30 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                <FiShield className="w-8 h-8 text-primary-600 dark:text-primary-400" />
               </div>
-              <h3 className="text-xl font-semibold mb-4">Security</h3>
-              <p className="text-secondary-600">
+              <h3 className="text-xl font-semibold mb-4 text-secondary-900 dark:text-white">Security</h3>
+              <p className="text-secondary-600 dark:text-secondary-300">
                 Ensuring secure transactions through blockchain technology and
                 smart contracts.
               </p>
@@ -184,11 +184,11 @@ function About() {
               transition={{ delay: 0.4 }}
               className="text-center"
             >
-              <div className="bg-primary-50 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
-                <FiGlobe className="w-8 h-8 text-primary-600" />
+              <div className="bg-primary-50 dark:bg-primary-900/30 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                <FiGlobe className="w-8 h-8 text-primary-600 dark:text-primary-400" />
               </div>
-              <h3 className="text-xl font-semibold mb-4">Global Reach</h3>
-              <p className="text-secondary-600">
+              <h3 className="text-xl font-semibold mb-4 text-secondary-900 dark:text-white">Global Reach</h3>
+              <p className="text-secondary-600 dark:text-secondary-300">
                 Connecting property investors and opportunities worldwide
                 through our platform.
               </p>
@@ -200,7 +200,7 @@ function About() {
       {/* Team Section */}
       <section className="py-16">
         <div className="container">
-          <h2 className="text-3xl font-bold text-center mb-12">
+          <h2 className="text-3xl font-bold text-center mb-12 text-secondary-900 dark:text-white">
             Our Leadership Team
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -211,7 +211,7 @@ function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="bg-white rounded-lg shadow-md overflow-hidden"
+                className="bg-white dark:bg-secondary-800 rounded-lg shadow-md dark:shadow-primary-900/20 overflow-hidden"
               >
                 <img
                   src={member.image}
@@ -219,11 +219,11 @@ function About() {
                   className="w-full h-64 object-cover"
                 />
                 <div className="p-6">
-                  <h3 className="text-xl font-semibold mb-2">{member.name}</h3>
-                  <p className="text-primary-600 font-medium mb-4">
+                  <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">{member.name}</h3>
+                  <p className="text-primary-600 dark:text-primary-400 font-medium mb-4">
                     {member.role}
                   </p>
-                  <p className="text-secondary-600 text-sm">{member.bio}</p>
+                  <p className="text-secondary-600 dark:text-secondary-300 text-sm">{member.bio}</p>
                 </div>
               </motion.div>
             ))}
@@ -232,9 +232,9 @@ function About() {
       </section>
 
       {/* Partners Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-white dark:bg-secondary-800">
         <div className="container">
-          <h2 className="text-3xl font-bold text-center mb-12">
+          <h2 className="text-3xl font-bold text-center mb-12 text-secondary-900 dark:text-white">
             Supported Cryptocurrencies
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto">
@@ -250,7 +250,7 @@ function About() {
                 <partner.icon
                   className={`w-16 h-16 mx-auto mb-4 ${partner.color}`}
                 />
-                <h3 className="text-xl font-semibold">{partner.name}</h3>
+                <h3 className="text-xl font-semibold text-secondary-900 dark:text-white">{partner.name}</h3>
               </motion.div>
             ))}
           </div>
@@ -260,7 +260,7 @@ function About() {
       {/* Awards Section */}
       <section className="py-16">
         <div className="container">
-          <h2 className="text-3xl font-bold text-center mb-12">
+          <h2 className="text-3xl font-bold text-center mb-12 text-secondary-900 dark:text-white">
             Recognition & Achievements
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto">
@@ -268,13 +268,13 @@ function About() {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="bg-white p-6 rounded-lg shadow-md text-center"
+              className="bg-white dark:bg-secondary-800 p-6 rounded-lg shadow-md dark:shadow-primary-900/20 text-center"
             >
-              <FiAward className="w-12 h-12 mx-auto mb-4 text-primary-600" />
-              <h3 className="text-xl font-semibold mb-2">
+              <FiAward className="w-12 h-12 mx-auto mb-4 text-primary-600 dark:text-primary-400" />
+              <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">
                 Best Blockchain Innovation
               </h3>
-              <p className="text-secondary-600">Real Estate Tech Awards 2024</p>
+              <p className="text-secondary-600 dark:text-secondary-300">Real Estate Tech Awards 2024</p>
             </motion.div>
 
             <motion.div
@@ -282,13 +282,13 @@ function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="bg-white p-6 rounded-lg shadow-md text-center"
+              className="bg-white dark:bg-secondary-800 p-6 rounded-lg shadow-md dark:shadow-primary-900/20 text-center"
             >
-              <FiBriefcase className="w-12 h-12 mx-auto mb-4 text-primary-600" />
-              <h3 className="text-xl font-semibold mb-2">
+              <FiBriefcase className="w-12 h-12 mx-auto mb-4 text-primary-600 dark:text-primary-400" />
+              <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">
                 Fastest Growing PropTech
               </h3>
-              <p className="text-secondary-600">Forbes Innovation 2024</p>
+              <p className="text-secondary-600 dark:text-secondary-300">Forbes Innovation 2024</p>
             </motion.div>
 
             <motion.div
@@ -296,13 +296,13 @@ function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.4 }}
-              className="bg-white p-6 rounded-lg shadow-md text-center"
+              className="bg-white dark:bg-secondary-800 p-6 rounded-lg shadow-md dark:shadow-primary-900/20 text-center"
             >
-              <FiShield className="w-12 h-12 mx-auto mb-4 text-primary-600" />
-              <h3 className="text-xl font-semibold mb-2">
+              <FiShield className="w-12 h-12 mx-auto mb-4 text-primary-600 dark:text-primary-400" />
+              <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">
                 Most Secure Platform
               </h3>
-              <p className="text-secondary-600">
+              <p className="text-secondary-600 dark:text-secondary-300">
                 Blockchain Security Excellence 2024
               </p>
             </motion.div>

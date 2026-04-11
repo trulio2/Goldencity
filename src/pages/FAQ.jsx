@@ -216,17 +216,17 @@ function FAQ() {
   }
 
   return (
-    <div className="min-h-screen bg-secondary-50 py-16">
+    <div className="min-h-screen bg-secondary-50 dark:bg-secondary-900 py-16">
       <div className="container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           className="max-w-3xl mx-auto"
         >
-          <h1 className="text-4xl font-bold text-center mb-4">
+          <h1 className="text-4xl font-bold text-center mb-4 text-secondary-900 dark:text-white">
             Frequently Asked Questions
           </h1>
-          <p className="text-secondary-600 text-center mb-12">
+          <p className="text-secondary-600 dark:text-secondary-300 text-center mb-12">
             Find answers to common questions about our platform, cryptocurrency
             payments, and real estate investment.
           </p>
@@ -235,12 +235,12 @@ function FAQ() {
             {faqSections.map((section, sectionIndex) => (
               <div
                 key={sectionIndex}
-                className="bg-white rounded-lg shadow-md overflow-hidden"
+                className="bg-white dark:bg-secondary-800 rounded-lg shadow-md dark:shadow-primary-900/20 overflow-hidden"
               >
-                <h2 className="text-xl font-semibold p-6 bg-secondary-50">
+                <h2 className="text-xl font-semibold p-6 bg-secondary-50 dark:bg-secondary-700 text-secondary-900 dark:text-white">
                   {section.title}
                 </h2>
-                <div className="divide-y divide-secondary-100">
+                <div className="divide-y divide-secondary-100 dark:divide-secondary-700">
                   {section.questions.map((item, questionIndex) => (
                     <div key={questionIndex} className="p-6">
                       <button
@@ -249,11 +249,11 @@ function FAQ() {
                           toggleSection(section.title, questionIndex)
                         }
                       >
-                        <span className="font-medium">{item.question}</span>
+                        <span className="font-medium text-secondary-900 dark:text-white">{item.question}</span>
                         {openSections[`${section.title}-${questionIndex}`] ? (
-                          <FiChevronUp className="flex-shrink-0 ml-4" />
+                          <FiChevronUp className="flex-shrink-0 ml-4 text-secondary-600 dark:text-secondary-300" />
                         ) : (
-                          <FiChevronDown className="flex-shrink-0 ml-4" />
+                          <FiChevronDown className="flex-shrink-0 ml-4 text-secondary-600 dark:text-secondary-300" />
                         )}
                       </button>
                       <AnimatePresence>
@@ -265,7 +265,7 @@ function FAQ() {
                             transition={{ duration: 0.3 }}
                             className="overflow-hidden"
                           >
-                            <p className="mt-4 text-secondary-600">
+                            <p className="mt-4 text-secondary-600 dark:text-secondary-300">
                               {item.answer}
                             </p>
                           </motion.div>
