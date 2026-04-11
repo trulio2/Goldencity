@@ -256,7 +256,7 @@ function Home() {
       <section className="relative h-[600px] flex items-center justify-center">
         <div className="absolute inset-0 overflow-hidden">
           <img
-            src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=80"
+            src="https://cataas.com/cat"
             alt="Hero background"
             className="w-full h-full object-cover"
           />
@@ -311,8 +311,12 @@ function Home() {
                 <div className="text-primary-600 dark:text-primary-400 text-2xl font-bold mb-4">
                   Step {index + 1}
                 </div>
-                <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">{step.title}</h3>
-                <p className="text-secondary-600 dark:text-secondary-300">{step.description}</p>
+                <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">
+                  {step.title}
+                </h3>
+                <p className="text-secondary-600 dark:text-secondary-300">
+                  {step.description}
+                </p>
               </div>
             </motion.div>
           ))}
@@ -386,8 +390,12 @@ function Home() {
                 </div>
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">{property.title}</h3>
-                <p className="text-secondary-600 dark:text-secondary-300 mb-4">{property.location}</p>
+                <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">
+                  {property.title}
+                </h3>
+                <p className="text-secondary-600 dark:text-secondary-300 mb-4">
+                  {property.location}
+                </p>
 
                 <div className="flex justify-between items-center mb-4">
                   <div>
@@ -409,19 +417,25 @@ function Home() {
 
                 <div className="space-y-2 mb-4">
                   <div className="flex justify-between text-sm">
-                    <span className="text-secondary-600 dark:text-secondary-300">Total Investors</span>
+                    <span className="text-secondary-600 dark:text-secondary-300">
+                      Total Investors
+                    </span>
                     <span className="font-medium text-secondary-900 dark:text-white">
                       {property.metrics.totalInvestors}
                     </span>
                   </div>
                   <div className="flex justify-between text-sm">
-                    <span className="text-secondary-600 dark:text-secondary-300">Funded</span>
+                    <span className="text-secondary-600 dark:text-secondary-300">
+                      Funded
+                    </span>
                     <span className="font-medium text-secondary-900 dark:text-white">
                       {property.metrics.funded}
                     </span>
                   </div>
                   <div className="flex justify-between text-sm">
-                    <span className="text-secondary-600 dark:text-secondary-300">Min Investment</span>
+                    <span className="text-secondary-600 dark:text-secondary-300">
+                      Min Investment
+                    </span>
                     <span className="font-medium text-secondary-900 dark:text-white">
                       {property.metrics.minInvestment}
                     </span>
@@ -445,7 +459,9 @@ function Home() {
       <section className="bg-secondary-50 dark:bg-secondary-900 pt-16">
         <div className="container">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">Why Choose GoldenCity</h2>
+            <h2 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">
+              Why Choose GoldenCity
+            </h2>
             <p className="text-secondary-600 dark:text-secondary-300">
               Experience the future of real estate investment
             </p>
@@ -465,7 +481,9 @@ function Home() {
                 <h3 className="text-xl font-semibold mb-2 text-secondary-900 dark:text-white">
                   {advantage.title}
                 </h3>
-                <p className="text-secondary-600 dark:text-secondary-300">{advantage.description}</p>
+                <p className="text-secondary-600 dark:text-secondary-300">
+                  {advantage.description}
+                </p>
               </motion.div>
             ))}
           </div>
@@ -502,7 +520,9 @@ function Home() {
           animate={{ opacity: 1, y: 0 }}
           className="text-center max-w-3xl mx-auto mb-12"
         >
-          <h1 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">Latest Insights</h1>
+          <h1 className="text-3xl font-bold mb-4 text-secondary-900 dark:text-white">
+            Latest Insights
+          </h1>
           <p className="text-secondary-600 dark:text-secondary-300">
             Stay informed with our latest articles and market analysis
           </p>
@@ -534,7 +554,9 @@ function Home() {
                   <h2 className="text-xl font-semibold mb-3 hover:text-primary-600 dark:hover:text-primary-400 transition-colors text-secondary-900 dark:text-white">
                     {post.title}
                   </h2>
-                  <p className="text-secondary-600 dark:text-secondary-300 mb-4">{post.excerpt}</p>
+                  <p className="text-secondary-600 dark:text-secondary-300 mb-4">
+                    {post.excerpt}
+                  </p>
                   <div className="flex items-center text-sm text-secondary-500 dark:text-secondary-400">
                     <FiUser className="mr-2" />
                     <span className="mr-4">{post.author}</span>
@@ -579,7 +601,9 @@ function Home() {
                           toggleSection(section.title, questionIndex)
                         }
                       >
-                        <span className="font-medium text-secondary-900 dark:text-white">{item.question}</span>
+                        <span className="font-medium text-secondary-900 dark:text-white">
+                          {item.question}
+                        </span>
                         {openSections[`${section.title}-${questionIndex}`] ? (
                           <FiChevronUp className="flex-shrink-0 ml-4 text-secondary-600 dark:text-secondary-300" />
                         ) : (
